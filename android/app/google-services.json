@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "791895026818",
+    "project_id": "focused-premise-492122-m0",
+    "storage_bucket": "focused-premise-492122-m0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791895026818:android:3afbb400bf3088d7add89b",
+        "android_client_info": {
+          "package_name": "com.taalamo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "791895026818-ftj9g9i54fsa6j13jq97bho0kd3famit.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsVRNVUG_pxO5ZmcZgcUlxFj2qipqDv5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "791895026818-ftj9g9i54fsa6j13jq97bho0kd3famit.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Taalamo splash screen (API 21+): dark green to primary green gradient -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#1A2E22"
+                android:endColor="#2ECC71"
+                android:angle="135"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

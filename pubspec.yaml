@@ -1,0 +1,118 @@
+name: taalamo
+description: تعلّمو - منصة التعلم العربية الشاملة
+publish_to: 'none'
+version: 1.0.0+1
+
+# Flutter 3.29–3.41 uses Dart 3.7.x — require at least Dart 3.3
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ─── Supabase Backend ─────────────────────────────────────────
+  # v2.5.x: latest v2 — fully compatible with Dart 3.3+, uses currentUser API
+  supabase_flutter: ^2.5.0
+  # http: required by supabase internals — keep in sync
+  http: ^1.2.0
+
+  # ─── State Management ─────────────────────────────────────────
+  # Riverpod 2.5.x: compatible with Dart 3.3+ and Flutter 3.29+
+  flutter_riverpod: ^2.5.1
+
+  # ─── Navigation ───────────────────────────────────────────────
+  # go_router 14.x: latest stable for Flutter 3.29+
+  go_router: ^14.2.0
+
+  # ─── YouTube Player ───────────────────────────────────────────
+  youtube_player_flutter: ^9.0.2
+
+  # ─── Local Storage ────────────────────────────────────────────
+  hive_flutter: ^1.1.0
+  flutter_secure_storage: ^9.2.2
+
+  # ─── Network ──────────────────────────────────────────────────
+  dio: ^5.7.0
+  # connectivity_plus 6.x: requires minSdk 21+ (which we have)
+  connectivity_plus: ^6.0.3
+
+  # ─── UI & Design ──────────────────────────────────────────────
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.6
+  # lottie 3.x: compatible with Flutter 3.29+
+  lottie: ^3.1.0
+  flutter_svg: ^2.0.10+1
+
+  # ─── Utilities ────────────────────────────────────────────────
+  # share_plus 10.x: compatible with Dart 3.3+ and Flutter 3.29+
+  share_plus: ^10.0.0
+  url_launcher: ^6.3.0
+  intl: ^0.19.0
+  timeago: ^3.6.1
+  package_info_plus: ^8.0.0
+  device_info_plus: ^10.1.0
+
+  # ─── Notifications ────────────────────────────────────────────
+  # flutter_local_notifications 17.x: latest, needs minSdk 21+
+  flutter_local_notifications: ^17.2.1+2
+
+  # Firebase Flutter SDK v3.x — requires Flutter 3.22+ / Dart 3.0+
+  # Works with compileSdk managed by flutter.compileSdkVersion (34+)
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.3
+  firebase_analytics: ^11.3.3
+
+  # ─── Image ────────────────────────────────────────────────────
+  image_picker: ^1.1.2
+
+  # ─── PDF & Certificates ───────────────────────────────────────
+  pdf: ^3.11.0
+  printing: ^5.13.1
+  path_provider: ^2.1.3
+
+  # ─── Google Sign-In (Supabase OAuth) ──────────────────────────
+  google_sign_in: ^6.2.1
+
+  # ─── Ads ──────────────────────────────────────────────────────
+  # google_mobile_ads 5.x: latest, requires minSdk 21+
+  google_mobile_ads: ^5.1.0
+
+  # ─── Misc ─────────────────────────────────────────────────────
+  equatable: ^2.0.5
+  uuid: ^4.4.0
+  fl_chart: ^0.68.0
+  percent_indicator: ^4.2.3
+  animated_text_kit: ^4.2.2
+  confetti: ^0.7.0
+  flutter_rating_bar: ^4.0.1
+  smooth_page_indicator: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # flutter_lints 4.x: latest for Dart 3.3+
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
